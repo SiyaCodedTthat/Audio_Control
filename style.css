@@ -1,0 +1,104 @@
+
+  /* 1. Colors in one place: change these first */
+  :root {
+    --page: #dfe7e5;
+    --panel: #163b3f;
+    --text: #f2f7f6;
+    --muted: #9fc0bd;
+    --accent: #ffc857;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body{
+    background-color: var(--page);
+    min-height: 100vh;
+    display:grid;
+    place-items: center;
+    padding:16px;
+
+    /*
+        display: grid; place-items: center; padding: 16px; 
+    */
+        
+  }
+
+
+
+.container{
+  display:flex;
+  flex-direction:column;
+  background-color:var(--panel);
+  padding:25px 30px;
+  margin:0px;
+    border-radius:30px;
+
+
+    
+width: 100%;
+ max-width: 360px;
+    /*
+         width: 100%; max-width: 360px; margin: 0; 
+    
+    */
+}
+
+.container img{
+  object-fit:cover;
+  width:180px;
+  height:180px;
+  align-self:center;
+}
+
+.container h2{
+  color:var(--text);
+  text-align:center;
+}
+
+.artistInfo{
+  display:flex;
+  justify-content:center;
+  color:var(--muted);
+  gap:20px;
+}
+
+.artistInfo ol{
+  display:flex;
+  gap:25px;
+  list-style-type:disc;
+}
+
+input{
+  background-color:var(--accent);
+}
+
+.track-time{
+  display:flex;
+  justify-content:space-between;
+  color:var(--muted);
+  font-weight:300;
+}
+
+.controlBtn{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  margin:20px auto;
+  
+}
+.fa-solid{
+  border-radius:50px;
+  font-size:1.8rem;
+  border:2px solid #9fc0bd;
+  padding:10px 15px;
+  color: #9fc0bd;
+}
+
+.fa-play{
+    color:var(--accent);
+   
+}
+label{
+    display: inline;
+    color:var(--muted);
+}
